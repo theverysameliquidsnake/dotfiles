@@ -418,7 +418,7 @@ cd yay
 makepkg -si
 
 # Install packages from AUR
-yay -S auto-cpufreq ttf-kanjistrokeorders pistol-git sunsetr brave-bin vesktop
+yay -S auto-cpufreq ttf-kanjistrokeorders pistol-git sunsetr brave-bin vesktop soteria-git
 
 # Enable cpufreq
 sudo systemctl enable auto-cpufreq
