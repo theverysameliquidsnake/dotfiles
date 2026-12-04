@@ -72,6 +72,7 @@ My [Arch Linux](https://archlinux.org) Thinkpad setup
   - [flatseal](https://wiki.archlinux.org/title/Flatpak)
   - [Bottles](https://usebottles.com)
 * Other:
+  - [soteria](https://github.com/ImVaskel/soteria)
   - [anki](https://wiki.archlinux.org/title/Anki)
   - [auto-cpufreq](https://github.com/AdnanHodzic/auto-cpufreq)
   - [btop](https://github.com/aristocratos/btop)
